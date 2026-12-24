@@ -2,7 +2,7 @@
 
 Free classroom organizer for university classes. First users: AUST CSE batch Inference 54, then the AUST CSE department, later other institutions. Goal: real daily use this semester. Reliability, speed and low data usage matter more than flashy features.
 
-Owner: Arena Labs (solo dev Rif). Knows React well, comfortable with TypeScript and SQL. Explain decisions briefly and skip the basics.
+Owner: Arena Labs. Knows React well, comfortable with TypeScript and SQL. Explain decisions briefly and skip the basics.
 
 ## Hard rules
 - **Free to run.** Everything must fit the free tiers (Supabase, Cloudflare Pages). No paid APIs. Flag anything that could hit a limit or cost money.
